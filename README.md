@@ -46,4 +46,4 @@ GitHub: https://github.com/irahulsingh9
 
 ## License
 
-MIT (see LICENSE). Additional licenses are in the server and Android repositories.
+All licenses are primary: choose any one (see LICENSE and licenses/).
