@@ -94,7 +94,7 @@ a:hover { text-decoration: underline; }
 }
 .cover {
   width: 180px; height: 180px; border-radius: 16px;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  object-fit: cover;
   box-shadow: 0 10px 30px rgba(124,92,255,.4);
 }
 .track { font-size: 18px; font-weight: 700; }
