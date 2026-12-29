@@ -1,5 +1,9 @@
 # Saavan
 
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Firahulsingh9.github.io%2Fsaavan%2F)](https://irahulsingh9.github.io/saavan/) [![GitHub](https://img.shields.io/github/stars/irahulsingh9/saavan?style=social)](https://github.com/irahulsingh9/saavan)
+
+**Live site:** https://irahulsingh9.github.io/saavan/
+
 ### Your music. Your server.
 
 Saavan is a free, open-source, self-hosted music platform. You run the server, and the Android app plays your music. No domain is needed, no third-party auth, and no vendor lock-in.
