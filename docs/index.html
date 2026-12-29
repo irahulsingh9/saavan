@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saavan - Your music. Your server.</title>
+  <meta name="description" content="Saavan is a free, open-source, self-hosted music platform. Run the server, play on Android." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <span class="logo">S</span>
+        <span>Saavan</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/irahulsingh9/saavan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <h1>Your music. Your server.</h1>
+      <p>Saavan is a free, open-source, self-hosted music platform. You run the server, and the Android app plays your music. No domain needed, no third-party auth, no vendor lock-in.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://github.com/irahulsingh9/saavan-android/releases/latest" target="_blank" rel="noopener">Download Saavan</a>
+        <a class="btn ghost" href="https://github.com/irahulsingh9/saavan" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+      <div class="stats">
+        <div><strong>Self-hosted</strong><span>Your data stays with you</span></div>
+        <div><strong>Open source</strong><span>Free forever</span></div>
+        <div><strong>No domain</strong><span>Render or Cloudflare</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="cover"></div>
+          <div class="track">Raat Ki Rani</div>
+          <div class="artist">Seedhe Maut</div>
+          <div class="bar"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="section">
+    <h2>Features</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Server</h3>
+        <ul>
+          <li>Phone + OTP login (self-hosted)</li>
+          <li>JWT access and refresh tokens</li>
+          <li>Music streaming with HTTP Range support</li>
+          <li>Admin endpoints and pre-registration</li>
+          <li>AI assistant with verified Saavan facts</li>
+          <li>Free Render hosting</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Android app</h3>
+        <ul>
+          <li>Phone + OTP login</li>
+          <li>Encrypted token storage (AES-256-GCM + Keystore)</li>
+          <li>Automatic token refresh and 401 retry</li>
+          <li>Server link box: paste or change your link</li>
+          <li>Shared default link from public config</li>
+          <li>Logout with server-side revocation</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Coming soon</h3>
+        <ul>
+          <li>Full music player (play, pause, seek, queue)</li>
+          <li>Library, playlists and search</li>
+          <li>Offline download</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="download" class="section alt">
+    <h2>Download</h2>
+    <p>Saavan runs on Android 8.0 and later. Install the signed APK from GitHub Releases.</p>
+    <a class="btn primary" href="https://github.com/irahulsingh9/saavan-android/releases/latest" target="_blank" rel="noopener">Get the Android app</a>
+    <p class="small">Looking for the server? See <a href="https://github.com/irahulsingh9/saavan-server" target="_blank" rel="noopener">saavan-server</a>.</p>
+  </section>
+
+  <section id="faq" class="section">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>Do I need to buy a domain?</summary>
+        <p>No. Use the free Render link or a Cloudflare quick tunnel.</p>
+      </details>
+      <details>
+        <summary>Where is the code?</summary>
+        <p>Server code is in saavan-server. Android code is in saavan-android.</p>
+      </details>
+      <details>
+        <summary>Where do I download the app?</summary>
+        <p>From the Releases page of the Android repository.</p>
+      </details>
+      <details>
+        <summary>Is my data sent to any third party?</summary>
+        <p>No. Everything runs on your own server and database.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Saavan is free and will always be. Developer: Rahul Singh.</p>
+    <p>
+      <a href="https://github.com/irahulsingh9/saavan" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://saavan-server.onrender.com/" target="_blank" rel="noopener">Server</a> ·
+      <a href="https://github.com/irahulsingh9/saavan-android/releases/latest" target="_blank" rel="noopener">Releases</a>
+    </p>
+  </footer>
+</body>
+</html>
