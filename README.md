@@ -28,13 +28,13 @@ The music on your server plays in the app. Nothing is sent to a third party.
 
 ## Download
 
-[Get the Android app](https://github.com/irahulsingh9/saavan-android/releases/latest)
+[Get the Android app (v4.3.0)](https://github.com/irahulsingh9/saavan-android/releases/latest)
 
-Saavan runs on Android 8.0 and later. Each release has a signed APK:
+Saavan runs on Android 8.0 and later. The current release includes `saavan-4.3.0.apk` (installable APK):
 
 | File | For |
 | --- | --- |
-| `saavan-<version>.apk` | All devices. Install over the old app. |
+| `saavan-4.3.0.apk` | All devices. Install over the old app. |
 
 **Install.** Download the APK on your phone, open it, and allow "Install unknown apps" if Android asks.
 
@@ -52,19 +52,13 @@ Looking for the server? See [saavan-server](https://github.com/irahulsingh9/saav
 - AI assistant with verified Saavan facts.
 - Free Render hosting.
 
-### Android app
-- Phone + OTP login.
-- Encrypted token storage (AES-256-GCM with Android Keystore).
-- Automatic access-token refresh and 401 retry.
-- Server link box: paste or change your server link.
-- Shared default server link fetched from a public config file on first run.
-- About Saavan dialog with description and GitHub links.
-- Logout with server-side refresh-token family revocation.
-
-### Coming soon
-- Full music player (play, pause, seek, queue).
-- Library, playlists and search.
-- Offline download.
+### Android app (v4.3.0)
+- 18 screens: splash, login, sign up, privacy, categories, home, search, now playing, lyrics, library, podcasts, profile, personal info, settings, preferences, help, logout, delete account.
+- Phone + OTP login, encrypted token storage (AES-256-GCM with Android Keystore), automatic token refresh.
+- Full player (play, pause, seek, next/previous), synced lyrics and podcast RSS playback.
+- Dual-API resilience: retry/backup server, catalog search across JioSaavn metadata, iTunes and Deezer official previews, LRCLIB + lyrics.ovh lyrics.
+- One-tap official platform links for JioSaavn, YouTube, Spotify, Amazon Music and Apple Music.
+- Server link box: paste or change your server link; logout with server-side refresh-token revocation.
 
 ---
 
